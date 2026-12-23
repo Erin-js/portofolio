@@ -5,25 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Erin Josephine Manik | Portofolio Data</title>
 <meta name="description" content="Portofolio Erin Josephine Manik, mahasiswa Teknologi Sains Data Universitas Airlangga: dashboard, analisis spasial, dan infografis.">
+<meta name="theme-color" content="#070c13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<a class="lewati" href="#tentang">Lewati ke isi</a>
-<div class="lembar">
-
+<a class="lewati" href="#isi">Lewati ke isi</a>
 <header class="atas">
-  <a class="logo" href="#awal">Erin Josephine</a>
-  <nav id="menu" aria-label="Menu utama">
-    <a href="#tentang">Tentang</a><a href="#infografis">Infografis</a><a href="#cara">Cara kerja</a><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a>
-  </nav>
-  <a class="tombol gelap" href="#kontak">Hubungi saya</a>
+  <a class="logo" href="index.html">Erin Josephine</a>
+  <nav id="menu" aria-label="Menu utama"><a href="#tentang">Tentang</a><a href="#infografis">Infografis</a><a href="#cara">Cara kerja</a><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a><a href="karya.html">Semua karya</a></nav>
+  <a class="tombol putih" href="#kontak">Hubungi saya</a>
   <button class="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 
-<main>
+<main id="isi">
 <section class="panggung" id="awal">
   <p class="nama-besar" aria-hidden="true">ERIN</p>
   <img class="foto" src="img/erin.webp" width="632" height="1374" alt="Foto Erin Josephine Manik">
@@ -35,7 +33,7 @@
   </div>
 </section>
 
-<section class="tentang" id="tentang">
+<section class="tentang wadah" id="tentang">
   <div>
     <h2>Dari tabel mentah sampai cerita yang dipahami orang</h2>
     <p class="prosa">Saya mahasiswa Teknologi Sains Data Universitas Airlangga angkatan 2024. Saya tertarik pada analisis data, machine learning, dan visualisasi data untuk isu sosial. Saya juga aktif sebagai researcher di IRIS, komunitas riset sains data dan AI FTMM.</p>
@@ -45,89 +43,72 @@
       <div><dd>3,53</dd><dt>IPK hingga semester 4</dt></div>
     </dl>
   </div>
-  <ul class="bidang">
-    <li><b>Mengolah data</b>Python, Pandas, ETL, web scraping</li>
-    <li><b>Menganalisis</b>EDA, K-Means, regresi spasial, scikit-learn</li>
-    <li><b>Menyajikan</b>Streamlit, Plotly, Folium, Figma, Illustrator</li>
+  <ul class="bidang muncul">
+    <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.700-4 3-9 3s-9-1.300-9-3M3 5v14c0 1.700 4 3 9 3s9-1.300 9-3V5"/></svg><div><b>Mengolah data</b>Python, Pandas, ETL, web scraping</div></li>
+    <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2v7.500L4.500 19a2 2 0 0 0 1.700 3h11.600a2 2 0 0 0 1.700-3L14 9.500V2M8.500 2h7M7 16h10"/></svg><div><b>Menganalisis</b>EDA, K-Means, regresi spasial, scikit-learn</div></li>
+    <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 17v-3M13 17V6M18 17v-7"/></svg><div><b>Menyajikan</b>Streamlit, Plotly, Folium, Figma, Illustrator</div></li>
   </ul>
 </section>
 
-<section class="infografis" id="infografis">
-  <div class="kepala"><h2>Infografis yang berangkat dari analisis</h2>
-    <div class="panah"><button id="mundur" aria-label="Karya sebelumnya">‹</button><button id="maju" aria-label="Karya berikutnya">›</button></div></div>
-  <div class="saring" role="group" aria-label="Saring menurut tema"></div>
-  <div class="rel" id="rel" tabindex="0" aria-label="Daftar infografis"></div>
+<section class="infografis berfoto" id="infografis" style="--foto:url(img/latar-jakarta.webp)">
+  <h2>Infografis yang berangkat dari analisis</h2>
+  <p class="arahan">Geser ke kiri atau kanan, lalu ketuk karya di tengah untuk melihat ukuran penuh.</p>
+  <div class="rel" id="rel" tabindex="0" role="group" aria-label="Infografis pilihan, geser atau pakai tombol panah"></div>
+  <div class="kendali"><button id="mundur" aria-label="Karya sebelumnya"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><div class="titik"></div><button id="maju" aria-label="Karya berikutnya"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
+  <a class="tombol putih" href="karya.html#infografis">Lihat semua infografis</a>
 </section>
 
-<section class="cara" id="cara">
+<section class="cara wadah" id="cara">
   <h2>Infografis yang baik dimulai dari pertanyaan, bukan dari warna.</h2>
-  <ol>
-    <li><b>Pahami masalahnya</b>Rumuskan pertanyaan, lalu cari sumber data yang bisa dipertanggungjawabkan.</li>
-    <li><b>Olah dan uji</b>Bersihkan data, cari pola, dan uji hasilnya sebelum menarik kesimpulan.</li>
-    <li><b>Sampaikan</b>Pilih bentuk yang paling mudah dipakai: dashboard, infografis, atau modul.</li>
+  <ol class="muncul">
+    <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M8.5 9a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.7-.9 1.4M11 15.2v.1"/></svg><b>1. Pahami masalahnya</b><p>Rumuskan pertanyaan, lalu cari sumber data yang bisa dipertanggungjawabkan.</p></li>
+    <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3H2l8 9.5V19l4 2v-8.500z"/></svg><b>2. Olah dan uji</b><p>Bersihkan data, cari pola, dan uji hasilnya sebelum menarik kesimpulan.</p></li>
+    <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 17v-3M13 17V6M18 17v-7"/></svg><b>3. Sampaikan</b><p>Pilih bentuk yang paling mudah dipakai: dashboard, infografis, atau modul.</p></li>
   </ol>
 </section>
 
-<section class="proyek" id="proyek">
+<section class="proyek berfoto" id="proyek" style="--foto:url(img/latar-nusantara.webp)">
+  <div class="wadah">
   <h2>Proyek pilihan</h2>
-  <article class="utama">
+  <article class="pk" id="puskesmasku">
+    <img class="bentuk" src="img/pk-bentuk.webp" alt="" width="690" height="600">
     <div class="isi">
-      <h3>PuskesmasKu</h3>
-      <p>Aplikasi antrean puskesmas Surabaya dengan data warehouse MySQL dan dashboard analitik untuk admin, petugas, dan masyarakat.</p>
+      <div class="merek"><img src="img/pk-logo.webp" alt="Logo PuskesmasKu" width="240" height="240"><h3>PuskesmasKu</h3></div>
+      <p>Sistem antrean puskesmas di Surabaya, lengkap dengan data warehouse dan dashboard analitik untuk admin, petugas, dan masyarakat.</p>
+      <p class="peran">Peran saya di tim: ETL Engineer. Saya membuat ETL dari database operasional ke data warehouse, versi Pentaho-nya, dan penjadwalan hariannya.</p>
       <ul>
-        <li>Star schema dengan fact_antrean dan tiga fact turunan</li>
-        <li>ETL harian pukul 00.05 WIB, penuh atau bertahap</li>
-        <li>Tabel agregat dan cache agar dashboard tetap cepat</li>
-        <li>Data pribadi seperti NIK tidak dibawa ke data warehouse</li>
+        <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.700-4 3-9 3s-9-1.300-9-3M3 5v14c0 1.700 4 3 9 3s9-1.300 9-3V5"/></svg>Satu tabel fakta antrean, enam dimensi, dan tabel turunan</li>
+        <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>ETL otomatis setiap hari pukul 00.05</li>
+        <li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4"/></svg>NIK tidak dibawa ke data warehouse</li>
       </ul>
-      <p class="kecil">Proyek tim mata kuliah Basis Data, 2026. Seluruh data adalah data dummy. Laravel, MySQL, GPT-Vis.</p>
-      <a class="tombol putih" href="https://github.com/Rhefanza/RS-database-system">Buka di GitHub</a>
+      <div class="aksi"><a class="tombol putih" href="https://github.com/Rhefanza/RS-database-system">Buka di GitHub</a><a class="tombol garis" href="karya.html#proyek">Selengkapnya</a></div>
+      <p class="kecil">Proyek tim mata kuliah Basis Data, 2026. Seluruh data adalah simulasi.</p>
     </div>
-    <svg class="skema" viewBox="0 0 520 440" role="img" aria-label="Star schema PuskesmasKu: fact_antrean di tengah, terhubung ke dim_waktu, dim_puskesmas, dim_layanan, dim_jadwal, dan dim_pasien">
-      <g stroke="#9fc0d3" stroke-width="2"><path d="M260 215V60M260 215L95 150M260 215L425 150M260 215L130 365M260 215L390 365"/></g>
-      <g class="dim"><g transform="translate(260 50)"><rect x="-76" y="-28" width="152" height="56" rx="14"/><text>dim_waktu</text></g><g transform="translate(92 148)"><rect x="-84" y="-28" width="168" height="56" rx="14"/><text>dim_puskesmas</text></g><g transform="translate(428 148)"><rect x="-76" y="-28" width="152" height="56" rx="14"/><text>dim_layanan</text></g><g transform="translate(126 372)"><rect x="-76" y="-28" width="152" height="56" rx="14"/><text>dim_jadwal</text></g><g transform="translate(394 372)"><rect x="-76" y="-28" width="152" height="56" rx="14"/><text>dim_pasien</text></g></g>
-      <g class="fakta" transform="translate(260 222)"><rect x="-98" y="-42" width="196" height="84" rx="20"/><text y="-7">fact_antrean</text><text class="sub" y="19">1 baris = 1 antrean</text></g>
-    </svg>
+    <div class="layar"><img src="img/pk-peta.webp" alt="Peta puskesmas di Surabaya pada PuskesmasKu" width="1078" height="672" loading="lazy"><img src="img/pk-dashboard.webp" alt="Dashboard analitik PuskesmasKu berisi ringkasan dan tren antrean" width="878" height="679" loading="lazy"></div>
   </article>
-
-  <div class="pasangan">
-    <article><div class="isi"><h3>IRIS Coastal Command Center</h3><p>Peta risiko kota pesisir Asia Tenggara, simulator kebijakan hingga 2050, dan laporan situasi.</p><p class="kecil">Juara 3 Dokter Data 2026</p><a class="tombol putih" href="https://irisearch.vercel.app/">Buka demo</a></div><img src="img/demo-iris.jpg" alt="Dashboard IRIS berisi peta risiko dan simulator kebijakan" width="1360" height="850"></article>
-    <article><div class="isi"><h3>ARISE</h3><p>Ketahanan beras ASEAN: konsentrasi pemasok dan simulasi gangguan impor dengan data AFSIS dan UN Comtrade.</p><p class="kecil">Next.js dan Python, 2026</p><a class="tombol putih" href="https://arise-dashboard-cyan.vercel.app">Buka demo</a></div><img src="img/demo-arise.jpg" alt="Halaman awal dashboard ARISE" width="1360" height="850"></article>
-    <article><div class="isi"><h3>TeduhLapak</h3><p>Pola panas di 261 kelurahan Jakarta untuk menentukan lokasi peneduh pedagang kaki lima.</p><p class="kecil">K-Means, LISA, Landsat, 2026</p><a class="tombol putih" href="https://teduh-lapak.vercel.app">Buka demo</a></div><img src="img/demo-teduhlapak.jpg" alt="Halaman awal TeduhLapak" width="1360" height="850"></article>
-    <article><div class="isi"><h3>OceanPatrol</h3><p>Laporan warga menjadi peta hotspot sampah laut Teluk Ambon dan zona prioritas. Prototipe memakai data demo.</p><p class="kecil">Juara 2 P!NGFEST 2026</p><a class="tombol putih" href="https://github.com/dgabs31/OceanPatrol">Buka di GitHub</a></div><img src="img/oceanpatrol-kecil.jpg" alt="Infografis OceanPatrol" width="560" height="792"></article>
+  <div class="deret"><article class="proyekan"><img src="img/demo-iris.jpg" alt="Dashboard IRIS berisi peta risiko dan simulator kebijakan" width="1360" height="850" loading="lazy"><div class="isi"><h3>IRIS Coastal Command Center</h3><p>Peta risiko kota pesisir Asia Tenggara, simulator kebijakan hingga 2050, dan laporan situasi.</p><p class="kecil">Juara 3 Dokter Data 2026</p><div class="aksi"><a class="tombol putih" href="https://irisearch.vercel.app/">Buka demo</a></div></div></article><article class="proyekan"><img src="img/demo-arise.jpg" alt="Halaman awal dashboard ARISE" width="1360" height="850" loading="lazy"><div class="isi"><h3>ARISE</h3><p>Ketahanan beras ASEAN: konsentrasi pemasok dan simulasi gangguan impor dengan data AFSIS dan UN Comtrade.</p><p class="kecil">Next.js dan Python, 2026</p><div class="aksi"><a class="tombol putih" href="https://arise-dashboard-cyan.vercel.app">Buka demo</a></div></div></article><article class="proyekan"><img src="img/demo-careerbridge.jpg" alt="Dashboard CareerBridge berisi ringkasan penempatan mahasiswa" width="1280" height="800" loading="lazy"><div class="isi"><h3>CareerBridge</h3><p>Dashboard Streamlit untuk memantau penempatan kerja mahasiswa di Career Development Center, dengan pipeline ETL dan 4 KPI utama.</p><p class="kecil">Juara Harapan 3 SSDC, Sebelas Maret Statistics Fair 2026</p><div class="aksi"><a class="tombol putih" href="https://ssdc2026023irissetdashboard.streamlit.app">Buka demo</a></div></div></article></div>
+  <a class="tombol putih" href="karya.html#proyek">Lihat semua proyek</a>
   </div>
-  <article class="ssdc"><div><h3>Dashboard Career Development Center</h3><p>Dashboard Streamlit untuk memantau penempatan kerja mahasiswa, dengan pipeline ETL dan 4 KPI utama.</p><p class="kecil">Juara Harapan 3 SSDC, Sebelas Maret Statistics Fair 2026</p></div>
-    <ul><li>Pencocokan otomatis</li><li>Kanban progres</li><li>Peringatan dini</li><li>Laporan IKU</li></ul></article>
 </section>
 
-<section class="pengalaman" id="pengalaman">
+<section class="pengalaman berfoto" id="pengalaman" style="--foto:url(img/latar-bromo.webp)">
+  <div class="wadah">
   <h2>Pengalaman dan penghargaan</h2>
-  <div class="kolom">
-    <div><h3>Literasi data</h3>
-      <p><b>Pengembang materi microcredential UNAIR</b>8 modul, dataset, notebook capstone, dan bank soal untuk 7 unit kompetensi.</p>
-      <p><b>SIGIA Desa, Lamongan</b>Sistem informasi gizi untuk kader posyandu beserta guidebook-nya. <a href="https://sigiadesa.com">Buka situs</a></p>
-      <p><b>Mentor D-Fest 2026</b>Mendampingi siswa SMA belajar Python dan sains data.</p></div>
-    <div><h3>Riset dan organisasi</h3>
-      <p><b>Researcher dan Staf Kreatif IRIS</b>Riset TB-Catch dan analisis sentimen media sosial, 2024–sekarang.</p>
-      <p><b>Staf Medkominfo BEM FTMM</b>PIC media partner dan penyuntingan konten Instagram, 2024–sekarang.</p>
-      <p><b>Koordinator Kreatif Binary 5.0</b>Membagi tugas tim dan mengarahkan desain acara, 2025.</p></div>
-    <div class="juara"><h3>Penghargaan</h3>
-      <p><b>Juara 1</b>Infografis Hi-Tech 2025, Politeknik Caltex Riau</p>
-      <p><b>Juara 2</b>Infografis IT-Venture P!NGFEST 2026, UNS</p>
-      <p><b>Juara 3</b>Infografis ACTION 2026, UNESA</p>
-      <p><b>Juara 3</b>Dokter Data 2026</p>
-      <p><b>Harapan 3</b>SSDC, Sebelas Maret Statistics Fair 2026</p></div>
+  <ul class="piala"><li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.500a2.500 2.500 0 0 1 0-5H6M18 9h1.500a2.500 2.500 0 0 0 0-5H18M4 22h16M10 14.700V17c0 1-3 2-3 5M14 14.700V17c0 1 3 2 3 5M18 2H6v7a6 6 0 0 0 12 0z"/></svg><b>Juara 1</b><span>Infografis Hi-Tech 2025, Politeknik Caltex Riau</span></li><li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.500a2.500 2.500 0 0 1 0-5H6M18 9h1.500a2.500 2.500 0 0 0 0-5H18M4 22h16M10 14.700V17c0 1-3 2-3 5M14 14.700V17c0 1 3 2 3 5M18 2H6v7a6 6 0 0 0 12 0z"/></svg><b>Juara 2</b><span>Infografis IT-Venture P!NGFEST 2026, UNS</span></li><li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.500a2.500 2.500 0 0 1 0-5H6M18 9h1.500a2.500 2.500 0 0 0 0-5H18M4 22h16M10 14.700V17c0 1-3 2-3 5M14 14.700V17c0 1 3 2 3 5M18 2H6v7a6 6 0 0 0 12 0z"/></svg><b>Juara 3</b><span>Infografis ACTION 2026, UNESA</span></li><li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.500a2.500 2.500 0 0 1 0-5H6M18 9h1.500a2.500 2.500 0 0 0 0-5H18M4 22h16M10 14.700V17c0 1-3 2-3 5M14 14.700V17c0 1 3 2 3 5M18 2H6v7a6 6 0 0 0 12 0z"/></svg><b>Juara 3</b><span>Dokter Data 2026</span></li><li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.500a2.500 2.500 0 0 1 0-5H6M18 9h1.500a2.500 2.500 0 0 0 0-5H18M4 22h16M10 14.700V17c0 1-3 2-3 5M14 14.700V17c0 1 3 2 3 5M18 2H6v7a6 6 0 0 0 12 0z"/></svg><b>Harapan 3</b><span>SSDC, Sebelas Maret Statistics Fair 2026</span></li></ul>
+  <ul class="jejak"><li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><div><h4>Pengembang materi microcredential UNAIR</h4><p>8 modul, dataset, notebook capstone, dan bank soal untuk 7 unit kompetensi.</p></div></li><li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2v7.500L4.500 19a2 2 0 0 0 1.700 3h11.600a2 2 0 0 0 1.700-3L14 9.500V2M8.500 2h7M7 16h10"/></svg><div><h4>Researcher dan Staf Kreatif IRIS</h4><p>Riset TB-Catch dan analisis sentimen media sosial.</p><time>2024–sekarang</time></div></li><li><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.500-1.500 3-3.200 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.800 0-3 .5-4.500 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4 3 5.500l7 7zM3.200 12h6.300l.5-1 2 4.500 2-7 1.500 3.500h5.300"/></svg><div><h4>SIGIA Desa, Lamongan</h4><p>Sistem informasi gizi untuk kader posyandu beserta guidebook-nya. <a href="https://sigiadesa.com">Buka situs</a></p></div></li></ul>
+  <a class="tombol putih" href="karya.html#pengalaman">Lihat semua pengalaman</a>
   </div>
 </section>
 
-<section class="kontak" id="kontak">
+<section class="kontak berfoto" id="kontak" style="--foto:url(img/latar-jawa-malam.webp)">
+  <div class="wadah">
   <h2>Punya data yang perlu diceritakan?</h2>
   <p>Saya terbuka untuk magang di bidang business intelligence dan literasi data.</p>
   <div class="aksi"><a class="tombol putih" href="mailto:erin8josephine@gmail.com">erin8josephine@gmail.com</a><a class="tombol garis" href="https://www.linkedin.com/in/erin-josephine-manik-219948321">LinkedIn</a><a class="tombol garis" href="https://github.com/Erin-js">GitHub</a></div>
+  </div>
 </section>
 </main>
-<footer><b>Erin Josephine Manik</b><span>Teknologi Sains Data, Universitas Airlangga</span><a href="#awal">Kembali ke atas</a></footer>
-</div>
+<footer><b>Erin Josephine Manik</b><span>Teknologi Sains Data, Universitas Airlangga</span><span class="sumber">Foto latar: NASA, Neneng Uswatun Hasanah, Niels Lange</span><a href="#awal">Kembali ke atas</a></footer>
 <dialog id="besar" aria-label="Infografis ukuran penuh"><button class="tutup" aria-label="Tutup">×</button><div class="bingkai"></div></dialog>
 <script src="script.js"></script>
 </body>
